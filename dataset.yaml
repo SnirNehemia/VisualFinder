@@ -1,0 +1,7 @@
+path: ./data/bottle_dataset_V0-V3_YOLO  # root dir
+train: images/train  # relative to path
+val: images/val      # relative to path (or images/train if you didn't split them)
+
+names:
+  0: Pacifier
+  1: Bottle
